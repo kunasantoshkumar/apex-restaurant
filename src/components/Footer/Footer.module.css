@@ -1,0 +1,22 @@
+.footer {
+  margin-top: 32px;
+  padding-block: 24px;
+  background: var(--forest);
+  color: var(--white);
+  scroll-margin-top: var(--header-height);
+}
+
+.inner {
+  width: min(100% - 40px, var(--max-width));
+  margin-inline: auto;
+}
+
+.brand {
+  font-size: 1.125rem;
+  font-weight: 700;
+}
+
+.copy {
+  margin-top: 8px;
+  font-size: 0.875rem;
+}
